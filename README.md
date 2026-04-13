@@ -1,2 +1,2 @@
 # zomato12
-online food delivery application
+online items delivery application
